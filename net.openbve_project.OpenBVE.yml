@@ -37,6 +37,7 @@ modules:
     buildsystem: cmake-ninja
     config-opts:
       - -DCMAKE_BUILD_TYPE=Release
+      - -DCMAKE_CXX_SCAN_FOR_MODULES=OFF
       - -DALSOFT_UTILS=OFF
       - -DALSOFT_EXAMPLES=OFF
       - -DALSOFT_TESTS=OFF
