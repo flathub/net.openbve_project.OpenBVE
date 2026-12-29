@@ -40,6 +40,8 @@ modules:
       - -DALSOFT_UTILS=OFF
       - -DALSOFT_EXAMPLES=OFF
       - -DALSOFT_TESTS=OFF
+      - -DALSOFT_ENABLE_MODULES=OFF
+    
     sources:
       - type: archive
         url: https://github.com/kcat/openal-soft/archive/refs/tags/1.25.2.tar.gz
