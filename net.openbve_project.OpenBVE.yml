@@ -32,7 +32,7 @@ modules:
       - type: archive
         url: https://dl.winehq.org/mono/sources/libgdiplus/libgdiplus-6.2.tar.gz
         sha256: 683adb7d99d03f6ee7985173a206a2243f76632682334ced4cae2fcd20c83bc9
-        
+
   - name: openbve
     buildsystem: simple
     build-options:
